@@ -1,0 +1,26 @@
+# Python
+**/__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+
+# SQLite DB (inside backend folder)
+backend/db.sqlite3
+
+# Environment variables
+.env
+
+# Media folder (inside backend folder)
+backend/media/
+backend/data/union_councils
+backend/local_data/
+
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
+
+backend/service_account.json
+
